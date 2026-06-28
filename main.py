@@ -1,10 +1,12 @@
-import pandas as pd
+from scorer import score_leads
 
 
 def main():
-    df = pd.read_csv("leads.csv")
-    print("Leads loaded successfully.")
-    print(df)
+    print("Starting Day 2: Lead Scoring")
+
+    score_leads()
+
+    print("Day 2 completed successfully.")
 
 
 if __name__ == "__main__":

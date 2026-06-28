@@ -2,6 +2,7 @@ from scorer import score_leads
 from enricher import enrich_personas
 from mailer import send_emails
 from classifier import classify_responses
+from reporter import generate_report
 
 
 def main():
@@ -19,7 +20,10 @@ def main():
     print("Step 4: Classifying responses")
     classify_responses()
 
-    print("Day 5 completed successfully")
+    print("Step 5: Generating campaign report")
+    generate_report()
+
+    print("Day 6 completed successfully")
 
 
 if __name__ == "__main__":

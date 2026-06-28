@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    depends_on:
+      - mailhog
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - SMTP_HOST=mailhog
+      - SMTP_PORT=1025
+    volumes:
+      - .:/app
+
+  mailhog:
+    image: mailhog/mailhog
+    ports:
+      - "1025:1025"
+      - "8025:8025"

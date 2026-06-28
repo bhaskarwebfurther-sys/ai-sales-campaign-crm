@@ -1,12 +1,17 @@
 from scorer import score_leads
+from enricher import enrich_personas
 
 
 def main():
-    print("Starting Day 2: Lead Scoring")
+    print("Starting AI-Powered Sales Campaign CRM")
 
+    print("Step 1: Scoring leads")
     score_leads()
 
-    print("Day 2 completed successfully.")
+    print("Step 2: Creating buyer personas")
+    enrich_personas()
+
+    print("Day 3 completed successfully")
 
 
 if __name__ == "__main__":

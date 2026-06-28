@@ -1,21 +1,21 @@
-name,company,role,email,industry,priority,score_reason
-John Smith,ABC Logistics,Operations Manager,john.smith@example.com,Logistics,8,"Operations Manager in Logistics industry, likely to need CRM and automation solutions"
-Sarah Lee,FinEdge Solutions,Founder,sarah.lee@example.com,Finance,8,Founder role at FinEdge Solutions in the finance industry suggests high potential for CRM adoption.
-Michael Brown,HealthSync,IT Director,michael.brown@example.com,Healthcare,8,IT Director in Healthcare industry is a good fit for AI-powered CRM campaign
-Emily Davis,RetailPro,Marketing Manager,emily.davis@example.com,Retail,8,"Marketing Manager in Retail industry, likely to benefit from CRM and automation"
-David Wilson,CloudNova,CTO,david.wilson@example.com,Technology,8,CTO role at a tech company indicates potential need for CRM and automation solutions
-Jessica Miller,GreenBuild,Procurement Manager,jessica.miller@example.com,Construction,8,"Procurement Manager in Construction industry, likely to have sales outreach needs"
-Robert Taylor,AutoMax,Sales Director,robert.taylor@example.com,Automotive,8,Sales Director role in Automotive industry suggests high potential for CRM adoption
-Amanda Clark,LearnSphere,Program Manager,amanda.clark@example.com,Education,8,Program Manager role in Education industry suggests potential need for CRM and automation solutions
-Chris Johnson,FoodChain Co,Operations Lead,chris.johnson@example.com,Food & Beverage,8,"Operations Lead in Food & Beverage industry, likely to benefit from CRM and automation"
-Laura Martinez,SecureBank,Compliance Manager,laura.martinez@example.com,Banking,8,Compliance Manager in Banking industry is likely to be interested in CRM and automation solutions.
-Daniel Anderson,DataWave,VP Engineering,daniel.anderson@example.com,Technology,8,VP Engineering role in Technology industry suggests high potential for CRM adoption
-Sophia Thomas,MedCore,Practice Manager,sophia.thomas@example.com,Healthcare,8,"Practice Manager in Healthcare industry, likely to benefit from CRM and automation"
-James White,ShipRight,Logistics Coordinator,james.white@example.com,Logistics,8,"Logistics Coordinator role has potential for CRM and automation needs, and the industry is a good fit."
-Olivia Harris,MarketLift,Head of Growth,olivia.harris@example.com,Marketing,8,"Head of Growth role suggests decision-making capabilities, and Marketing industry may benefit from CRM and automation."
-William Martin,InsurePlus,Product Manager,william.martin@example.com,Insurance,8,"Product Manager in Insurance industry, likely to need CRM and automation solutions"
-Mia Thompson,FinTrust,Operations Analyst,mia.thompson@example.com,Finance,8,"Operations Analyst role in Finance industry suggests potential need for CRM and automation, scoring high."
-Ethan Garcia,BuildSmart,Project Manager,ethan.garcia@example.com,Construction,8,Project Manager in Construction industry is a good fit for AI-powered CRM
-Ava Robinson,ShopEase,Customer Success Manager,ava.robinson@example.com,E-commerce,8,Customer Success Manager role in e-commerce industry suggests potential need for CRM and automation solutions.
-Noah Lewis,TechBridge,Engineering Manager,noah.lewis@example.com,Technology,8,Engineering Manager in Technology industry is a high-priority lead
-Isabella Walker,WellnessPro,Clinic Director,isabella.walker@example.com,Healthcare,8,Clinic Director in Healthcare industry is a high-priority lead for AI-powered CRM campaign
+name,company,role,email,industry,priority,score_reason,persona
+John Smith,ABC Logistics,Operations Manager,john.smith@example.com,Logistics,8,Operations Manager in Logistics industry is a good fit for AI-powered CRM,Cost-Conscious Ops Manager
+Sarah Lee,FinEdge Solutions,Founder,sarah.lee@example.com,Finance,8,Founder role at a finance company indicates potential need for CRM and automation solutions.,Growth-Focused Finance Founder
+Michael Brown,HealthSync,IT Director,michael.brown@example.com,Healthcare,8,"IT Director in Healthcare industry, likely to need CRM and automation solutions",Data-Driven IT Director
+Emily Davis,RetailPro,Marketing Manager,emily.davis@example.com,Retail,8,Marketing Manager in Retail industry is a good fit for CRM and automation solutions,Data-Driven Marketing Lead
+David Wilson,CloudNova,CTO,david.wilson@example.com,Technology,8,CTO role at a tech company suggests high potential for CRM adoption,Tech-Savvy IT Leader
+Jessica Miller,GreenBuild,Procurement Manager,jessica.miller@example.com,Construction,8,"Procurement Manager in Construction industry, likely to need CRM and automation solutions",Data-Driven Procurement Manager
+Robert Taylor,AutoMax,Sales Director,robert.taylor@example.com,Automotive,8,Sales Director role in Automotive industry suggests high potential for CRM adoption,Data-Driven Sales Director
+Amanda Clark,LearnSphere,Program Manager,amanda.clark@example.com,Education,8,"Program Manager in Education industry, likely to need CRM and automation solutions",Data-Driven Program Manager
+Chris Johnson,FoodChain Co,Operations Lead,chris.johnson@example.com,Food & Beverage,8,"Operations Lead in Food & Beverage industry, likely to need CRM and automation solutions",Data-Driven Operations Lead
+Laura Martinez,SecureBank,Compliance Manager,laura.martinez@example.com,Banking,8,Compliance Manager in Banking industry is likely to have decision-making authority and may benefit from AI-powered CRM.,Compliance-Focused Banking Manager
+Daniel Anderson,DataWave,VP Engineering,daniel.anderson@example.com,Technology,8,VP Engineering role in Technology industry suggests high potential for CRM adoption,Data-Driven Tech Leader
+Sophia Thomas,MedCore,Practice Manager,sophia.thomas@example.com,Healthcare,8,"Practice Manager in Healthcare industry, likely to need CRM and automation solutions",Data-Driven Healthcare Leader
+James White,ShipRight,Logistics Coordinator,james.white@example.com,Logistics,8,"Logistics Coordinator role is relevant to CRM and automation needs, and the industry is a good fit.",Data-Driven Logistics Leader
+Olivia Harris,MarketLift,Head of Growth,olivia.harris@example.com,Marketing,8,"Head of Growth role is relevant to CRM and automation, and the Marketing industry may benefit from these solutions.",Data-Driven Marketing Lead
+William Martin,InsurePlus,Product Manager,william.martin@example.com,Insurance,8,"Product Manager in Insurance industry, likely to need CRM and automation solutions",Data-Driven Product Manager
+Mia Thompson,FinTrust,Operations Analyst,mia.thompson@example.com,Finance,8,"Operations Analyst role in Finance industry suggests potential need for CRM and automation, scoring high.",Data-Driven Finance Analyst
+Ethan Garcia,BuildSmart,Project Manager,ethan.garcia@example.com,Construction,8,Project Manager in Construction industry is a good fit for AI-powered CRM,Data-Driven Project Manager
+Ava Robinson,ShopEase,Customer Success Manager,ava.robinson@example.com,E-commerce,8,Customer Success Manager role in e-commerce industry indicates potential need for CRM and automation solutions,E-commerce Growth Champion
+Noah Lewis,TechBridge,Engineering Manager,noah.lewis@example.com,Technology,8,Engineering Manager in Technology industry is a high-priority lead for AI-powered CRM,Tech-Savvy Engineering Manager
+Isabella Walker,WellnessPro,Clinic Director,isabella.walker@example.com,Healthcare,8,"Clinic Director in the Healthcare industry is likely to benefit from CRM and automation, making them a high-priority lead.",Healthcare Growth Strategist
